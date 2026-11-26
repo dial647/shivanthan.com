@@ -193,7 +193,17 @@ a{
   font-weight:700;
 }
 
-.connector{
+.connector{ul{
+  padding-left:25px;
+}
+
+li{
+  margin-bottom:8px;
+}
+
+.card a{
+  color:white;
+}
   width:2px;
   height:30px;
   background:#38bdf8;
@@ -206,3 +216,5 @@ a{
     repeat(auto-fit,minmax(180px,1fr));
   gap:20px;
 }
+
+

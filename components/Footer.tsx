@@ -2,12 +2,16 @@ export default function Footer() {
   return (
     <footer className="footer">
 
-      Cybersecurity • AI Automation • Infrastructure
+      <div>
+        Cybersecurity • AI Automation • Energy Optimisation
+      </div>
 
       <br />
 
-      Sydney, NSW Australia
+      <div>
+        Sydney, NSW Australia
+      </div>
 
     </footer>
-  )
+  );
 }

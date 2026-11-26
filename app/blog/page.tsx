@@ -1,44 +1,62 @@
+import Navbar from "../../components/Navbar";
+import Footer from "../../components/Footer";
+
 export default function BlogPage() {
   return (
-    <main className="container">
+    <main>
 
-      <section className="hero">
+      <div className="container">
 
-        <h1>Research & Blog</h1>
+        <Navbar />
 
-        <p>
-          Thoughts, experiments and
-          technical writeups covering
-          infrastructure, AI and energy.
-        </p>
+        <section className="hero">
+          <h1>Research & Blog</h1>
 
-      </section>
-
-      <div className="cards">
-
-        <div className="card">
-          <h3>Building an AI Energy Advisor</h3>
           <p>
-            Using LLMs to optimise
-            battery discharge duration.
+            Technical notes, experiments
+            and platform documentation.
           </p>
+        </section>
+
+        <div className="cards">
+
+          <a
+            href="/blog/ai-energy-advisor"
+            className="card"
+          >
+            <h3>AI Energy Advisor</h3>
+
+            <p>
+              Optimising battery strategies
+              using AI.
+            </p>
+          </a>
+
+          <a
+            href="/blog/cloudflare-tunnel"
+            className="card"
+          >
+            <h3>Cloudflare Tunnel Architecture</h3>
+
+            <p>
+              Secure remote access.
+            </p>
+          </a>
+
+          <a
+            href="/blog/docker-networking"
+            className="card"
+          >
+            <h3>Docker Networking</h3>
+
+            <p>
+              Managing container communication.
+            </p>
+          </a>
+
         </div>
 
-        <div className="card">
-          <h3>Cloudflare Tunnel Architecture</h3>
-          <p>
-            Securely exposing internal
-            services to the internet.
-          </p>
-        </div>
-
-        <div className="card">
-          <h3>Docker Networking Explained</h3>
-          <p>
-            Managing containers and
-            cross-network communication.
-          </p>
-        </div>
+        <Footer />
 
       </div>
 
