@@ -1,0 +1,21 @@
+services:
+
+  website:
+    build: .
+    container_name: shivanthan-site
+
+    restart: unless-stopped
+
+    ports:
+      - "3000:3000"
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflared-2
+    restart: unless-stopped
+    command: tunnel run
+    environment:
+      - TUNNEL_TOKEN=eyJhIjoiOGJmYWYxYTNhYmYyMTAwMDIyYjg1MTM1YjM3MjIxZTciLCJ0IjoiNjllMTM2YTUtMDllYi00MDEwLWE5ZGMtNTQ1Mjg1NzI2NGJkIiwicyI6IllUUmhNell6TURVdFpHVTVOeTAwWmpnekxUZzRNV1F0WkRGbFpERTBaRFppTmpFeCJ9
+
+networks:
+   default:
+     name: home-network
