@@ -130,3 +130,79 @@ a{
   margin-top:120px;
   padding:50px;
 }
+
+.topology{
+  background:#0f172a;
+  border:1px solid #1e293b;
+  border-radius:20px;
+  padding:40px;
+  text-align:center;
+}
+
+.node{
+  background:#111827;
+  border:1px solid #38bdf8;
+  border-radius:10px;
+  padding:16px;
+  margin:12px auto;
+  width:220px;
+}
+
+.primary{
+  background:#38bdf8;
+  color:black;
+  font-weight:700;
+}
+
+.connector{
+  width:2px;
+  height:30px;
+  background:#38bdf8;
+  margin:auto;
+}
+
+.serviceGrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  gap:20px;
+}
+
+.section{
+  margin-top:80px;
+}
+
+.topology{
+  background:#0f172a;
+  border:1px solid #1e293b;
+  border-radius:20px;
+  padding:40px;
+  margin-top:30px;
+}
+
+.node{
+  background:#111827;
+  border:1px solid #38bdf8;
+  border-radius:12px;
+  padding:16px;
+  text-align:center;
+}
+
+.primary{
+  background:#38bdf8;
+  color:black;
+  font-weight:700;
+}
+
+.connector{
+  width:2px;
+  height:30px;
+  background:#38bdf8;
+  margin:auto;
+}
+
+.serviceGrid{
+  display:grid;
+  grid-template-columns:
+    repeat(auto-fit,minmax(180px,1fr));
+  gap:20px;
+}

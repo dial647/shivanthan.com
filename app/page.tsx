@@ -1,23 +1,13 @@
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import Topology from "../components/Topology";
+
 export default function Home() {
   return (
     <main>
-
       <div className="container">
 
-        <div className="navbar">
-
-          <div className="logo">
-            Shivanthan
-          </div>
-
-          <div className="links">
-            <a href="/projects">Projects</a>
-            <a href="/energy-lab">Energy</a>
-            <a href="/homelab">Homelab</a>
-            <a href="/blog">Blog</a>
-          </div>
-
-        </div>
+        <Navbar />
 
         <section className="hero">
 
@@ -32,6 +22,16 @@ export default function Home() {
             Renewable Energy Optimisation
             and Self-Hosted Infrastructure.
           </p>
+
+        </section>
+
+        <section className="section">
+
+          <h2 className="sectionTitle">
+            Platform Architecture
+          </h2>
+
+          <Topology />
 
         </section>
 
@@ -127,9 +127,7 @@ export default function Home() {
           <div className="cards">
 
             <div className="card">
-              <h3>
-                AI Energy Advisor
-              </h3>
+              <h3>AI Energy Advisor</h3>
 
               <p>
                 Building AI-assisted solar
@@ -138,9 +136,7 @@ export default function Home() {
             </div>
 
             <div className="card">
-              <h3>
-                Docker Homelab
-              </h3>
+              <h3>Docker Homelab</h3>
 
               <p>
                 Running Home Assistant,
@@ -150,9 +146,7 @@ export default function Home() {
             </div>
 
             <div className="card">
-              <h3>
-                Cloudflare Tunnel
-              </h3>
+              <h3>Cloudflare Tunnel</h3>
 
               <p>
                 Secure public access to
@@ -164,18 +158,9 @@ export default function Home() {
 
         </section>
 
-        <footer className="footer">
-
-          Cybersecurity • AI Automation • Energy Optimisation
-
-          <br />
-
-          Sydney, NSW Australia
-
-        </footer>
+        <Footer />
 
       </div>
-
     </main>
-  )
+  );
 }
